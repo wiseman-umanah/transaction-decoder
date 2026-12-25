@@ -40,6 +40,7 @@ struct BTCTable {
 
 fn main() {
     let mut tx_input = String::new();
+    println!("Enter the transaction hex to be decoded: ");
 
     // read from stream
     io::stdin().read_line(&mut tx_input).unwrap();
